@@ -5,7 +5,7 @@ import os
 # ==========================================
 BOT_TOKEN = os.getenv("BOT_TOKEN", "9215102837:AAERH6w8Z2878A2iuew6dekl6dtYIO1EXIY")
 BOT_USERNAME = os.getenv("BOT_USERNAME", "@khushi_1001_Bot")
-ADMINS = [a for a in ["7577713537", ""] if a]
+ADMINS = [a for a in ["7577713537", "7012544125"] if a]
 
 # MongoDB Connection
 MONGO_URI = os.getenv("MONGO_URI", "mongodb+srv://monjitbora161_db_user:tonny%40123@tonny.rc1s0tu.mongodb.net/tonny?retryWrites=true&w=majority&appName=tonny")
